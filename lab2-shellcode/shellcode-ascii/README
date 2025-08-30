@@ -1,0 +1,27 @@
+ Lab02: shellcode-ascii
+=======================
+
+   In this challenge, you will write a shellcode that contains only
+   printable characters, perhaps to evade rule-based filtering systems,
+   such as an IDS. Write a shellcode that reads the flag from
+   /proc/flag!
+   
+   ; build
+   $ ./make.sh
+   
+   ; run your shellcode
+   $ cat readflag.bin | ./target
+   
+   ; submit your flag on the submission site
+   
+   NOTE. you must get your flag from the ./target binary!
+   
+   * Refs
+     http://phrack.org/issues/57/15.html#article
+
+ - target    : target
+ - type      : misc
+ - arch      : 64
+ - level     : 55
+ - points    : 20
+ - uid       : 22055

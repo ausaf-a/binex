@@ -1,0 +1,339 @@
+194 /lib/ld-linux.so.2
+1c5 f}Xygd(
+42d _IO_stdin_used
+43c fgets
+442 snprintf
+44b stdin
+451 sleep
+457 fread
+45d exit
+462 putchar
+46a fflush
+471 fopen
+477 strlen
+47e __ctype_b_loc
+48c feof
+491 stdout
+498 atoi
+49d pclose
+4a4 __libc_start_main
+4b6 stderr
+4bd __sysv_signal
+4cb sprintf
+4d3 strchr
+4da popen
+4e0 getenv
+4e7 fclose
+4ee memset
+4f5 fputs
+4fb __isoc99_sscanf
+50b fwrite
+512 libc.so.6
+51c GLIBC_2.3
+526 GLIBC_2.7
+530 GLIBC_2.1
+53a GLIBC_2.0
+544 GLIBC_2.34
+54f __gmon_start__
+16ef VSQRP
+18b7 QjPP
+19c9 ***t
+19d0 runc
+19d7 ated
+1a61 RPQh	
+25e5 Pj,j
+300a %s: Error: Couldn't open %s
+3027 Usage: %s [<input_file>]
+3044                                                              
+3082           ,--.!,   ____                  _     _       _     
+30c0        __/   -*-  | __ )  ___  _ __ ___ | |__ | | __ _| |__  
+30fe      ,d08b.  '|`  |  _ \ / _ \| '_ ` _ \| '_ \| |/ _` | '_ \ 
+313c     0088MM        | |_) | (_) | | | | | | |_) | | (_| | |_) |
+317a      `9MMP'       |____/ \___/|_| |_| |_|_.__/|_|\__,_|_.__/ 
+31b8             cs6265                                           
+31f8 Welcome to my fiendish little bomb. You have N? phases with
+3234 which to blow yourself up. See you alive!
+325e seriously, security question?
+327c (hint: %s)
+328c Phase 1 defused. How about the next one?
+32b5 rock? paper? scissors?
+32cc Got it. Here is the next phase!
+32ec password
+32f8 Yes, don't trust anyone. Let's move.
+331d quick
+3323 That's number 3. Keep going!
+3340 jump
+3345 Halfway there!
+3354 binary
+335c So you got that one.  Try this one.
+3380 array
+3386 Good work!  On to the next...
+33a4 list
+33ac You've defused the bomb, but need to find the flag!
+33e0 raspberry
+33ec Congratulations! Please submit this final flag to get points:
+342a    https://tc.gtisc.gatech.edu:5006
+3450 So you think you can stop the bomb with ctrl-c, do you?
+3488 Well...
+3490 OK. :-)
+3498 %d %d %d %d %d %d
+34aa init bomb
+34b4 Error: Premature EOF on stdin
+34d2 GRADE_BOMB
+34dd Error: Input line too long
+34f8 defused
+3500 exploded
+3509 %s:phase%d:%s
+3518                                                          
+3552                      __,-~~/~    `---.                   
+358c                    _/_,---(      ,    )                  
+35c6                __ /        <    /   )  \___              
+3600 - ------===;;;'====------------------===;;;===----- -  - 
+363a                  \/  ~'~'~'~'~'~\~'~)~'/                 
+3674                  (_ (   \  (     >    \)                 
+36ae                   \_( _ <         >_>'                   
+36e8                      ~ `-i' ::>|--'                      
+3722                          I;|.|.|                         
+375c                         <|i::|i|`.                       
+3796                        (` ^''`-' ')                      
+37d6 BOOM!! The bomb has blown up.
+37f4 Your instructor has been notified.
+3817 %d %d %s
+3820 OpenSesame!
+382c Curses, you've found the secret phase!
+3854 But finding it and solving it are quite different...
+388c Log should not contain ' or "
+38aa {"apikey": "%s", "log": "%s"}
+38cb /proc/flag
+38d8 Please insert your kflag.ko to get the flag!
+3905 This is your flag:
+391c What were the last four digits of your childhood telephone number?
+395f scissors
+3968 paper
+396e rock
+3973 1pAs$wOrd!
+397e %d %d
+39a4 Wow! You've defused the secret stage!
+39ca %.4d
+39d0 Enter your api-key: 
+39e5 Log should not contain '"'
+3a00 https://tc.gtisc.gatech.edu:5006
+3a24 curl -s -f -F key=%s -F log="%s" %s/checkin/lab01/bomb1
+3a5c Too long log entry: %s
+3a75 Failed to open a pipe
+3a8c Failed to checkin to the submission server!
+3ab9 Log should not contain ' or "
+3c6b ;*2$"4
+50a0 bovik
+55e0 GCC: (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+5d1d _IO_buf_end
+5d29 set_apikey
+5d34 fopen
+5d3a _old_offset
+5d46 read_line
+5d50 _IO_save_end
+5d5d short int
+5d67 size_t
+5d6e main
+5d73 _IO_write_ptr
+5d81 _flags
+5d88 _IO_buf_base
+5d95 cur_phase
+5d9f infile
+5da6 _markers
+5daf _IO_read_end
+5dbc _freeres_buf
+5dc9 phase_pi
+5dd2 phase_jump
+5ddd long long int
+5deb _lock
+5df1 __int64_t
+5dfb phase_defused
+5e09 printf
+5e10 _cur_column
+5e1c phase_quick
+5e28 phase_strcmp
+5e35 argv
+5e3a exit
+5e3f _IO_FILE
+5e48 unsigned char
+5e56 phase_array
+5e62 argc
+5e67 long long unsigned int
+5e7e _IO_marker
+5e89 _shortbuf
+5e93 _IO_write_base
+5ea2 _unused2
+5eab _IO_read_ptr
+5eb8 short unsigned int
+5ecb initialize_bomb
+5edb _freeres_list
+5ee9 __pad5
+5ef0 GNU C99 13.3.0 -m32 -mtune=generic -march=i686 -ggdb -O0 -std=c99 -fno-stack-protector -fno-pie -fstack-check=no -fasynchronous-unwind-tables -fstack-clash-protection
+5f97 phase_password
+5fa6 _IO_codecvt
+5fb2 phase_binary
+5fbf _IO_write_end
+5fcd __off64_t
+5fd7 __off_t
+5fdf _chain
+5fe6 phase_list
+5ff1 _IO_wide_data
+5fff _IO_backup_base
+600f stdin
+6015 _flags2
+601d _mode
+6023 _IO_read_base
+6031 _vtable_offset
+6040 _IO_save_base
+604e _fileno
+6056 phase_funcall
+6064 _IO_lock_t
+606f /home/seclab/seclab-open/lab/lab/lab01/_bomblab1
+60a0 bomb.c
+60a7 /usr/lib/gcc/x86_64-linux-gnu/13/include
+60d0 /usr/include/i386-linux-gnu/bits
+60f1 /usr/include/i386-linux-gnu/bits/types
+6118 /usr/include
+6125 stddef.h
+612e types.h
+6136 struct_FILE.h
+6144 stdio.h
+614c support.h
+6156 phases.h
+615f submit.h
+6168 stdlib.h
+6975 crt1.o
+697c __abi_tag
+6986 __wrap_main
+6992 crtstuff.c
+699d deregister_tm_clones
+69b2 __do_global_dtors_aux
+69c8 completed.0
+69d4 __do_global_dtors_aux_fini_array_entry
+69fb frame_dummy
+6a07 __frame_dummy_init_array_entry
+6a26 bomb.c
+6a2d support.c
+6a37 sig_handler
+6a43 notify
+6a4a phases.c
+6a53 array.0
+6a5b submit.c
+6a64 __FRAME_END__
+6a72 _DYNAMIC
+6a7b __GNU_EH_FRAME_HDR
+6a8e _GLOBAL_OFFSET_TABLE_
+6aa4 skip
+6aa9 phase_defused
+6abb phase_strcmp
+6ac8 __libc_start_main@GLIBC_2.34
+6ae5 __x86.get_pc_thunk.bx
+6afb phase_funcall
+6b09 fflush@GLIBC_2.0
+6b1a checkin_output
+6b2d stderr@GLIBC_2.0
+6b3e strings_equal
+6b4c phase_array
+6b58 fgets@GLIBC_2.0
+6b68 checkin
+6b70 compute_pi
+6b7b _edata
+6b82 fclose@GLIBC_2.1
+6b93 sleep@GLIBC_2.0
+6bb3 _fini
+6bb9 popen@GLIBC_2.1
+6bc9 num_input_strings
+6bdb blank_line
+6be6 fwrite@GLIBC_2.0
+6bf7 fread@GLIBC_2.0
+6c07 phase_list
+6c12 node3
+6c18 explode_bomb
+6c25 node1
+6c2b getenv@GLIBC_2.0
+6c3c __data_start
+6c49 __sysv_signal@GLIBC_2.0
+6c61 node5
+6c67 __gmon_start__
+6c76 exit@GLIBC_2.0
+6c85 fun7
+6c8a __dso_handle
+6c97 pclose@GLIBC_2.1
+6ca8 _IO_stdin_used
+6cbb feof@GLIBC_2.0
+6cca func4
+6cd0 gmsg
+6cd5 strchr@GLIBC_2.0
+6ce9 strlen@GLIBC_2.0
+6cfa string_length
+6d08 stdin@GLIBC_2.0
+6d18 __isoc99_sscanf@GLIBC_2.7
+6d36 fopen@GLIBC_2.1
+6d4a memset@GLIBC_2.0
+6d5b snprintf@GLIBC_2.0
+6d6e cur_phase
+6d78 putchar@GLIBC_2.0
+6d8a _end
+6d8f _dl_relocate_static_pie
+6da7 secret_phase
+6db4 _fp_hw
+6dbb infile
+6dc2 stdout@GLIBC_2.0
+6dd3 __bss_start
+6ddf userid
+6df2 read_line
+6e00 phase_pi
+6e09 strings_not_equal
+6e1b phase_binary
+6e28 scratch
+6e30 print_key
+6e3a func_game
+6e44 sprintf@GLIBC_2.0
+6e56 phase_jump
+6e61 atoi@GLIBC_2.0
+6e70 __TMC_END__
+6e7c node2
+6e82 node4
+6e88 phase_quick
+6e94 fputs@GLIBC_2.0
+6ea4 node6
+6eaa _init
+6eb0 read_six_numbers
+6ec5 phase_password
+6ed4 initialize_bomb
+6ee4 __ctype_b_loc@GLIBC_2.3
+6efc set_apikey
+6f08 .symtab
+6f10 .strtab
+6f18 .shstrtab
+6f22 .interp
+6f2a .note.gnu.build-id
+6f3d .note.ABI-tag
+6f4b .gnu.hash
+6f55 .dynsym
+6f5d .dynstr
+6f65 .gnu.version
+6f72 .gnu.version_r
+6f81 .rel.dyn
+6f8a .rel.plt
+6f93 .init
+6f99 .text
+6f9f .fini
+6fa5 .rodata
+6fad .eh_frame_hdr
+6fbb .eh_frame
+6fc5 .init_array
+6fd1 .fini_array
+6fdd .dynamic
+6fe6 .got
+6feb .got.plt
+6ff4 .data
+6ffa .bss
+6fff .comment
+7008 .debug_aranges
+7017 .debug_info
+7023 .debug_abbrev
+7031 .debug_line
+703d .debug_str
+7048 .debug_line_str

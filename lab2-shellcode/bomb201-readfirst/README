@@ -1,0 +1,12 @@
+ Lab02: bomb201-readfirst
+=========================
+
+   Enter the flag you've got from bomb201-readfirst
+
+ - target    : ../bomb
+ - type      : misc
+ - arch      : 64
+ - level     : 15
+ - points    : 20
+ - uid       : 22015
+ - hashval   : 40D82775

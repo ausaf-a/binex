@@ -1,0 +1,14 @@
+ Lab02: env
+===========
+
+   In this challenge, you will be exploring layouts (e.g., mappings and
+   addresses) of a running process. Please answer questions that ./target
+   asks.
+
+ - target    : target
+ - type      : misc
+ - arch      : 64
+ - level     : 31
+ - points    : 20
+ - uid       : 22031
+ - hashval   : 7DF62541

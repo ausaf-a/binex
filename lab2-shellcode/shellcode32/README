@@ -1,0 +1,49 @@
+ Lab02: shellcode32
+===================
+
+   This challenge helps you prepare shellcodes on x86 (32-bit) architecture,
+   which is a basic step toward writing an advanced exploitation. Write a
+   shellcode (asm!) that reads a flag from /proc/flag!
+   
+   shellcode.S is an example shellcode we provide for you.
+   It invokes `execve` system call with "/bin/sh" as an argument,
+   which spwans a shell, with which you can do whatever you want,
+   such as `cat`ting the flag:
+   
+    ; build
+    $ ./make.sh
+   
+    ; check the compiled shellcode
+    $ objdump -m i386 -D -b binary shellcode.bin
+   
+    ; run it against ./test_your_shellcode to spawn a shell
+    $ (cat shellcode.bin; echo; cat) | ./test_your_shellcode
+    ...
+    cat /proc/flag
+   
+   
+    Unfortunately, that is not a legitimate flag.
+    Note that you need to get your flag printed by the `target` binary.
+   
+    Now, this `target` only allows you to invoke only a small set of
+    system calls, and execve is not one of them. You should first
+    analyze `target` to find what are the allowed system calls.
+   
+    Then, please modify readflag.S to write an appropriate payload that
+    directly reads the flag from file `/proc/flag` and prints it.
+   
+    ; modify readflag.S, rebuild, and run your shellcode against ./target
+    $ ./make.sh
+    $ cat readflag.bin | ./target
+   
+    ; submit your flag on the submission site
+   
+    NOTE. again, you must get your flag from the ./target binary!!
+
+ - target    : target
+ - type      : misc
+ - arch      : 32
+ - level     : 35
+ - points    : 20
+ - uid       : 22035
+ - hashval   : B4539C70

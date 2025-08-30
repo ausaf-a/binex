@@ -1,0 +1,12 @@
+ Lab02: bomb202-objdump
+=======================
+
+   Enter the flag you've got from bomb202-objdump
+
+ - target    : ../bomb
+ - type      : misc
+ - arch      : 64
+ - level     : 20
+ - points    : 20
+ - uid       : 22020
+ - hashval   : 40D82775
