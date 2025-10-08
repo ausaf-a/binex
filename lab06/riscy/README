@@ -1,0 +1,34 @@
+ Lab06: riscy
+=============
+
+   Have you heard of RISCV? There is a rumor that it is the most _secure_
+   ISA. Let's see how RISCY is RISCV? Let's ROP!
+   
+   To emulate,
+   
+       $ qemu-riscv64-static ./target
+   
+   To debug,
+   
+       $ qemu-riscv64-static -g 9000 ./target
+       $ gdb-multiarch
+       (gdb) target remote localhost:9000
+       (gdb) c
+   
+   For disassembly,
+   
+       $ /usr/riscv64-linux-gnu/bin/objdump -d ./target
+   
+   Good luck!
+   
+   * Ref
+     - https://riscv.github.io/riscv-isa-manual/snapshot/unprivileged
+     - https://wiki.debian.org/RISC-V
+
+ - target    : suid_wrapper
+ - type      : local
+ - arch      : 64
+ - level     : 91
+ - points    : 20
+ - uid       : 26091
+ - hashval   : 9762BCDA

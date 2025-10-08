@@ -1,0 +1,41 @@
+tune2fs 1.46.5 (30-Dec-2021)
+Filesystem volume name:   <none>
+Last mounted on:          /
+Filesystem UUID:          e33868a5-23ca-57a7-b052-d8e6023099fb
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      ext_attr resize_inode dir_index filetype sparse_super large_file
+Filesystem flags:         signed_directory_hash 
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              16384
+Block count:              16384
+Reserved block count:     819
+Overhead clusters:        1031
+Free blocks:              11470
+Free inodes:              15460
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Reserved GDT blocks:      3
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         16384
+Inode blocks per group:   1024
+Last mount time:          n/a
+Last write time:          Wed Dec 31 19:00:00 1969
+Mount count:              1
+Maximum mount count:      -1
+Last checked:             Wed Dec 31 19:00:00 1969
+Check interval:           0 (<none>)
+Lifetime writes:          16 MB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:	          256
+Required extra isize:     32
+Desired extra isize:      32
+Default directory hash:   half_md4
+Directory Hash Seed:      923cc24f-cfcb-58c9-8048-269767863d41

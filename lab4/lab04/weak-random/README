@@ -1,0 +1,15 @@
+ Lab04: weak-random
+===================
+
+   Pseudo-random is not quiet strong if your seed is guessable. Using
+   it as canary is bad idea.
+   
+     $ man rand
+
+ - target    : target
+ - type      : local
+ - arch      : 32
+ - level     : 30
+ - points    : 20
+ - uid       : 24030
+ - hashval   : 4089BE32

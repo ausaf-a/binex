@@ -1,0 +1,51 @@
+Filesystem volume name:   <none>
+Last mounted on:          /
+Filesystem UUID:          e33868a5-23ca-57a7-b052-d8e6023099fb
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      ext_attr resize_inode dir_index filetype sparse_super large_file
+Filesystem flags:         signed_directory_hash 
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              16384
+Block count:              16384
+Reserved block count:     819
+Overhead clusters:        1031
+Free blocks:              11470
+Free inodes:              15460
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Reserved GDT blocks:      3
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         16384
+Inode blocks per group:   1024
+Last mount time:          n/a
+Last write time:          Wed Dec 31 19:00:00 1969
+Mount count:              1
+Maximum mount count:      -1
+Last checked:             Wed Dec 31 19:00:00 1969
+Check interval:           0 (<none>)
+Lifetime writes:          16 MB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:	          256
+Required extra isize:     32
+Desired extra isize:      32
+Default directory hash:   half_md4
+Directory Hash Seed:      923cc24f-cfcb-58c9-8048-269767863d41
+
+
+Group 0: (Blocks 0-16383)
+  Primary superblock at 0, Group descriptors at 1-1
+  Reserved GDT blocks at 2-4
+  Block bitmap at 5 (+5)
+  Inode bitmap at 6 (+6)
+  Inode table at 7-1030 (+7)
+  11470 free blocks, 15460 free inodes, 153 directories
+  Free blocks: 1408-1423, 1536-1574, 1591-1633, 1663-2047, 2128-2159, 2176-2191, 2336-2351, 2586-2587, 2594, 2608, 2626, 2628, 2701, 2828, 2845, 2863, 3072-3087, 3184-3199, 3488-3503, 3536-3567, 3581-3583, 4024-4047, 4238-4256, 4273, 4275-4312, 4320, 4336-4607, 4626-4627, 4640, 4690-4691, 4746, 4884-4885, 5086-5087, 5104-5105, 5120-5135, 5137-5167, 5179-5199, 5248-5263, 5308-5311, 5328-5359, 5408-5423, 5470-5471, 5504-5519, 5525-5535, 5544-5583, 5615-5631, 5682-5683, 5693-5695, 5697-5699, 5701-5702, 5704-5705, 5707-5708, 5715-5720, 5722-5723, 5727-5728, 5754-5785, 5798-5803, 5813-5853, 5855-5865, 5870, 5887-5915, 5932-5959, 5985-6148, 6155-6162, 6179-6180, 6269-6671, 6675-6703, 6706-6735, 6767-6799, 6806-6831, 6834-6863, 6893-6927, 6976-7007, 7072-7167, 7203-16383
+  Free inodes: 925-16384

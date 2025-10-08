@@ -1,0 +1,171 @@
+!strings -tx ./bomb
+    318 /lib64/ld-linux-x86-64.so.2
+    37d SQt|
+    741 fgets
+    747 stdin
+    74d strncpy
+    755 __stack_chk_fail
+    766 __printf_chk
+    773 free
+    778 fread
+    77e exit
+    783 __getdelim
+    78e fflush
+    795 fopen
+    79b strlen
+    7a2 __ctype_b_loc
+    7b0 usleep
+    7b7 __memcpy_chk
+    7c4 feof
+    7c9 stdout
+    7d0 __fprintf_chk
+    7de pclose
+    7e5 __libc_start_main
+    7f7 stderr
+    7fe __sysv_signal
+    80c strchr
+    813 popen
+    819 getenv
+    820 fclose
+    827 fputs
+    82d __isoc99_sscanf
+    83d __fgets_chk
+    849 __snprintf_chk
+    858 strcmp
+    85f libc.so.6
+    869 GLIBC_2.3
+    873 GLIBC_2.7
+    87d GLIBC_2.4
+    887 GLIBC_2.34
+    892 GLIBC_2.3.4
+    89e GLIBC_2.2.5
+    8aa __gmon_start__
+   1621 PTE1
+   1844 AVAUD
+   184b .ATUH
+   18a8 []A\A]A^
+   18bb ]A\A]A^
+   18f4 AVAUD
+   18fb .ATUH
+   1950 []A\A]A^
+   1a04 ATUS
+   1a10 Hc=-;
+   1a6f []A\
+   1b34 tJHc
+   1fc1 D$81
+   2069 %O9hpjyx
+   2075 H3T$
+   207c Gz$$%ts1H3
+   2094 D$8dH+
+   20b3 jyx&&&&
+   20bb H9D$
+   20d4 ATE1
+   20fa D$h1
+   2100 D$`aaaa
+   2111 )D$ 
+   2116 )D$0
+   211b )D$@
+   2120 )D$P
+   21ab D$hdH+
+   21bc p[]A\
+   2294 AVAUA
+   22a0 ATUH
+   230c ZYH=
+   23a3 []A\A]A^
+   3004 %s: Error: Couldn't open %s
+   3021 Usage: %s [<input_file>]
+   303b read asm!
+   3045 (hint: %s)
+   3053 ceaser
+   305a Yes! almost there ..
+   306f f***
+   3074 Nice!
+   307a Well...
+   3082 OK. :-)
+   308b defused
+   3093 exploded
+   309c %s:phase%d:%s
+   30aa init bomb
+   30b9 %d %d %d %d %d %d
+   30cb GRADE_BOMB
+   30d6 Error: Input line too long
+   30f2 ***truncated***
+   3107 # %02d%%
+   3110 Log should not contain ' or "
+   312e {"apikey": "%s", "log": "%s"}
+   314f /proc/flag
+   315a This is your flag:
+   316f /proc/self/status
+   3181 TracerPid:	0
+   318f The first flag is free! Try!
+   31ad no gdb
+   31b4 devils
+   31bb hidden phase
+   31c8 Decrypting: 
+   31d5 Gz$$%ts1%O9hpjyx&&&&
+   31ea brainfuuu
+   31f4 minfxxx
+   31fc Enter your api-key: 
+   3211 Log should not contain '"'
+   322c Too long log entry: %s
+   3243 Failed to open a pipe
+   3260                                                              
+   329e           ,--.!,   ____                  _     _       _     
+   32dc        __/   -*-  | __ )  ___  _ __ ___ | |__ | | __ _| |__  
+   331a      ,d08b.  '|`  |  _ \ / _ \| '_ ` _ \| '_ \| |/ _` | '_ \ 
+   3358      0088MM       | |_) | (_) | | | | | | |_) | | (_| | |_) |
+   3396      `9MMP'       |____/ \___/|_| |_| |_|_.__/|_|\__,_|_.__/ 
+   33d4             cs6265                                           
+   3418 Welcome to my fiendish little bomb. You have N? phases with
+   3458 which to blow yourself up. See you alive!
+   3488 Great, let's move to the next phase!
+   34b0 So you think you can stop the bomb with ctrl-c, do you?
+   34f0                                                          
+   352a                      __,-~~/~    `---.                   
+   3564                    _/_,---(      ,    )                  
+   359e                __ /        <    /   )  \___              
+   35d8 - ------===;;;'====------------------===;;;===----- -  - 
+   3612                  \/  ~'~'~'~'~'~\~'~)~'/                 
+   364c                  (_ (   \  (     >    \)                 
+   3686                   \_( _ <         >_>'                   
+   36c0                      ~ `-i' ::>|--'                      
+   36fa                          I;|.|.|                         
+   3734                         <|i::|i|`.                       
+   376e                        (` ^''`-' ')                      
+   37b0 BOOM!! The bomb has blown up.
+   37d0 Your instructor has been notified.
+   37f8 Error: Premature EOF on stdin
+   3818 Please insert your kflag.ko to get the flag!
+   3848 curl -s -f -F key=%s -F log="%s" %s/checkin/lab02/bomb2
+   3880 https://tc.gtisc.gatech.edu:5006
+   38a8 Failed to checkin to the submission server!
+   3980 tsernfmolauidvbyaaaaaaaaaaaaaaaa
+   3af7 9*3$"
+   5100 GCC: (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+   512c .shstrtab
+   5136 .interp
+   513e .note.gnu.property
+   5151 .note.gnu.build-id
+   5164 .note.ABI-tag
+   5172 .gnu.hash
+   517c .dynsym
+   5184 .dynstr
+   518c .gnu.version
+   5199 .gnu.version_r
+   51a8 .rela.dyn
+   51b2 .rela.plt
+   51bc .init
+   51c2 .plt.sec
+   51cb .text
+   51d1 .fini
+   51d7 .rodata
+   51df .eh_frame_hdr
+   51ed .eh_frame
+   51f7 .init_array
+   5203 .fini_array
+   520f .dynamic
+   5218 .got
+   521d .got.plt
+   5226 .data
+   522c .bss
+   5231 .comment

@@ -1,0 +1,21 @@
+ Lab06: upto-retaddr
+====================
+
+   You cannot write beyond the return address, but can we utilize
+   the payload in the heap region?
+   
+   The target binary is:
+   
+       CANARY    : disabled
+       FORTIFY   : disabled
+       NX        : ENABLED
+       PIE       : disabled
+       RELRO     : Partial
+
+ - target    : target
+ - type      : local
+ - arch      : 32
+ - level     : 32
+ - points    : 20
+ - uid       : 26032
+ - hashval   : 86152D56

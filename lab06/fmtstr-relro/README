@@ -1,0 +1,33 @@
+ Lab06: fmtstr-relro
+====================
+
+   Overwriting GOT was so convenient. In fact, we can secure
+   a target binary by making the GOT region read-only; just
+   bind all functions when the binary is about to launch
+   and make the region read-only, so called RELRO
+   (RELocation Read Only).
+   
+   Unfortunately, even after hardening the binary with RELRO,
+   there is a remaining attack surface. Carefully examine
+   what happens when a program terminates.
+   
+     $ man atexit
+   
+   Also, you might want to read these source files from glibc:
+   exit.c, atexit.c, cxa_atexit.c and sysdep-64.h
+   
+   The target binary is:
+   
+       CANARY    : disabled
+       FORTIFY   : disabled
+       NX        : ENABLED
+       PIE       : disabled
+       RELRO     : FULL
+
+ - target    : target
+ - type      : local
+ - arch      : 64
+ - level     : 90
+ - points    : 20
+ - uid       : 26090
+ - hashval   : 6E4AD792

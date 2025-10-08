@@ -1,0 +1,73 @@
+   0x401fa0:	endbr64
+   0x401fa4:	push   rbx
+   0x401fa5:	mov    esi,0x401c60
+   0x401faa:	mov    rbx,rdi
+   0x401fad:	mov    edi,0x5
+   0x401fb2:	sub    rsp,0x40
+   0x401fb6:	mov    rax,QWORD PTR fs:0x28
+   0x401fbf:	mov    QWORD PTR [rsp+0x38],rax
+   0x401fc4:	xor    eax,eax
+   0x401fc6:	call   0x4012f0 <signal@plt>
+   0x401fcb:	mov    edx,0x32
+   0x401fd0:	mov    rsi,rbx
+   0x401fd3:	mov    rdi,rsp
+   0x401fd6:	call   0x401240 <strncpy@plt>
+   0x401fdb:	mov    esi,0x4031c8
+   0x401fe0:	mov    edi,0x2
+   0x401fe5:	xor    eax,eax
+   0x401fe7:	call   0x401370 <__printf_chk@plt>
+   0x401fec:	mov    rdi,QWORD PTR [rip+0x310d]        # 0x405100 <stdout>
+   0x401ff3:	call   0x401340 <fflush@plt>
+   0x401ff8:	mov    rcx,rsp
+   0x401ffb:	lea    rdi,[rsp+0x32]
+   0x402000:	movsx  edx,BYTE PTR [rcx]
+   0x402003:	sub    edx,0x1b
+   0x402006:	movsxd rax,edx
+   0x402009:	mov    esi,edx
+   0x40200b:	imul   rax,rax,0xffffffffb40b40b5
+   0x402012:	sar    esi,0x1f
+   0x402015:	shr    rax,0x20
+   0x402019:	add    eax,edx
+   0x40201b:	sar    eax,0x6
+   0x40201e:	sub    eax,esi
+   0x402020:	imul   eax,eax,0x5b
+   0x402023:	sub    edx,eax
+   0x402025:	add    edx,0x20
+   0x402028:	mov    BYTE PTR [rcx],dl
+   0x40202a:	int3
+   0x40202b:	add    rcx,0x1
+   0x40202f:	cmp    rdi,rcx
+   0x402032:	jne    0x402000
+   0x402034:	xor    eax,eax
+   0x402036:	mov    esi,0x40316d
+   0x40203b:	mov    edi,0x2
+   0x402040:	call   0x401370 <__printf_chk@plt>
+=> 0x402045:	cmp    DWORD PTR [rip+0x8514],0x64        # 0x40a560
+   0x40204c:	je     0x402053
+   0x40204e:	call   0x401a80
+   0x402053:	mov    rdi,rbx
+   0x402056:	call   0x401270 <strlen@plt>
+   0x40205b:	mov    edx,0x32
+   0x402060:	cmp    rax,rdx
+   0x402063:	cmova  rax,rdx
+   0x402067:	movabs rdx,0x78796a7068394f25
+   0x402071:	mov    BYTE PTR [rsp+rax*1],0x0
+   0x402075:	xor    rdx,QWORD PTR [rsp+0x8]
+   0x40207a:	movabs rax,0x3173742524247a47
+   0x402084:	xor    rax,QWORD PTR [rsp]
+   0x402088:	or     rax,rdx
+   0x40208b:	je     0x4020b1
+   0x40208d:	call   0x401a80
+   0x402092:	mov    rax,QWORD PTR [rsp+0x38]
+   0x402097:	sub    rax,QWORD PTR fs:0x28
+   0x4020a0:	jne    0x4020c4
+   0x4020a2:	add    rsp,0x40
+   0x4020a6:	mov    edi,0x403053
+   0x4020ab:	pop    rbx
+   0x4020ac:	jmp    0x401cd0
+   0x4020b1:	movabs rax,0x2626262678796a
+   0x4020bb:	cmp    QWORD PTR [rsp+0xd],rax
+   0x4020c0:	jne    0x40208d
+   0x4020c2:	jmp    0x402092
+   0x4020c4:	call   0x401280 <__stack_chk_fail@plt>
+   0x4020c9:	nop    DWORD PTR [rax+0x0]

@@ -1,0 +1,22 @@
+ Lab05: moving-target
+=====================
+
+   Hijack the eip, and jump to a moving target, jump_to_here()!
+   
+   ./check-aslr.sh and see aslr-pie.png for your system's entrophy.
+   
+   The target binary is:
+   
+       CANARY    : disabled
+       FORTIFY   : disabled
+       NX        : ENABLED
+       PIE       : ENABLED
+       RELRO     : FULL
+
+ - target    : target
+ - type      : local
+ - arch      : 32
+ - level     : 8
+ - points    : 20
+ - uid       : 25008
+ - hashval   : 70639657

@@ -1,0 +1,2 @@
+file:/home/lab03/jmp-to-env/target=0x80491e6:if argc < 2
+file:/home/lab03/jmp-to-env/target=0x80491f3:eax=argv[1]

@@ -1,0 +1,44 @@
+ Lab04: tls
+===========
+
+   Do you know where the canary is? In x86, the `gs` segment register contains
+   a memory region allocated per thread, namely, TLS (Thread-local storage).
+   The canary is placed at a certain offset away from the beginning of the TLS
+   section as shown below:
+   
+   ```
+   mov    eax,gs:0x14              ; copy the canary value from gs:0x14 to eax
+   mov    DWORD PTR [ebp-0x8],eax  ; put it in the local stack (above ret)
+   xor    eax,eax
+   ```
+   
+   What would happen if you can overwrite the actual canary (the region in TLS
+   that stores the canary value)?
+   
+   You can find the actual location of TLS with the `gsbase` command in pwndbg.
+   Can you locate the canary from the following (hint: 0x14)?
+   
+   ```
+     > gsbase
+     0xf7f83080
+     > telescope 0xf7f83080
+     00:0000│   0xf7f83080 ← xor    byte ptr [eax], 0xf8 /* 0xf7f83080 */
+     01:0004│   0xf7f83084 → 0xf7f835e8 ← 1
+     02:0008│   0xf7f83088 → 0xf7f83080 ← xor    byte ptr [eax], 0xf8 /* 0xf7f83080 */
+     03:000c│   0xf7f8308c ← 0
+     04:0010│   0xf7f83090 → 0xf7fcfb50 (__kernel_vsyscall) ← push   ecx
+     05:0014│   0xf7f83094 ← add    byte ptr [edx - 0x4368938a], dh /* 0x6c76b200 */
+     06:0018│   0xf7f83098 ← xchg   eax, edi /* 0x3f99bc97 */
+     07:001c│   0xf7f8309c ← 0
+   ```
+   
+   Ref.
+   - https://en.wikipedia.org/wiki/Thread-local_storage
+
+ - target    : target
+ - type      : local
+ - arch      : 32
+ - level     : 46
+ - points    : 20
+ - uid       : 24046
+ - hashval   : B88476FF
