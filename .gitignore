@@ -1,0 +1,34 @@
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
+*~
+
+# lab VM home-dir boilerplate
+.ssh/
+.cache/
+.bashrc
+.profile
+.hushlogin
+.bash_history
+.gdb_history
+
+# crash dumps
+core
+core.*
+
+# disassembler databases (Ghidra / Binary Ninja / IDA)
+*.rep/
+*.gpr
+*.lock
+*.bndb
+*.i64
+*.idb
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local scratch (not part of the writeups)
+/scratch/
